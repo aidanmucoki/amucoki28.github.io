@@ -87,14 +87,13 @@ h3 {
 .headshot {
   display: block;
   margin: 0 auto;
-  width: 190px;
-  height: 190px;
+  width: 220px;
+  height: 220px;
   object-fit: cover;
-  object-position: center top;
-  border-radius: 50%;
+  object-position: center 60%;
+  border-radius: 16px;
   border: 5px solid #fff;
   box-shadow: 0 8px 24px rgba(0, 0, 0, 0.35);
-}
 }
 }
 #home h1 {
